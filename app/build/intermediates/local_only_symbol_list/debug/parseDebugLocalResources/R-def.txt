@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+color chhavi_accent
+color chhavi_black
+color chhavi_surface
+color chhavi_text
+drawable ic_camera
+drawable ic_flash
+drawable ic_grid
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_switch_camera
+drawable pose_dynamic_angle
+drawable pose_portrait_standing
+drawable pose_sitting_casual
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string camera_permission_required
+string grant_permission
+string phase_one_message
+string phase_one_title
+style Theme.Chhavi
+xml backup_rules
+xml data_extraction_rules

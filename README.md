@@ -18,7 +18,7 @@ This workspace currently contains the completed **Phase 1 project foundation** a
 - MediaPipe pose detector wrapper, templates, smoothing, normalization, and similarity matching
 - Official MediaPipe pose model downloaded to `app/src/main/assets/models/`
 
-CameraX lifecycle and manual controls, the complete camera UI, and gallery implementation are intentionally deferred to Phase 3 and Phase 4.
+CameraX lifecycle and manual controls are implemented in Phase 3. The complete camera UI and gallery implementation are implemented in Phase 4.
 
 ## Module Structure
 

@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.chhavi.camera.app-mergeDebugResources-61:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Manish Test\\.gradle\\caches\\8.11.1\\transforms\\9add6e12e9784c25d432b5a5ae55192c\\transformed\\appcompat-1.1.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

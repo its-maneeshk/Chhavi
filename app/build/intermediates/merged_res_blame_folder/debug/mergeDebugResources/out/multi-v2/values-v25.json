@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.chhavi.camera.app-mergeDebugResources-61:/values-v25/values-v25.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Manish Test\\.gradle\\caches\\8.11.1\\transforms\\9add6e12e9784c25d432b5a5ae55192c\\transformed\\appcompat-1.1.0\\res\\values-v25\\values-v25.xml",
+                    "from": {
+                        "startLines": "2,3,4,6",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,126,209,308",
+                        "endLines": "2,3,5,7",
+                        "endColumns": "70,82,12,12",
+                        "endOffsets": "121,204,303,414"
+                    }
+                }
+            ]
+        }
+    ]
+}

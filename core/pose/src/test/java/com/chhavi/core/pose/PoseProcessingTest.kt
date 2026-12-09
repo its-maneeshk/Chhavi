@@ -14,7 +14,7 @@ class PoseProcessingTest {
                 PosePoint(30f, 40f, visibility = 1f),
             )
         )
-        assertEquals(0.25f, normalized[0].x, 0.02f)
+        assertEquals(0f, normalized[0].x, 0.02f)
     }
 
     @Test

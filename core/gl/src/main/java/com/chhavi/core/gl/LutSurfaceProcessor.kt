@@ -11,7 +11,7 @@ import android.opengl.GLES30
 import android.view.Surface
 import androidx.camera.core.SurfaceOutput
 import androidx.camera.core.SurfaceRequest
-import androidx.camera.core.processing.SurfaceProcessor
+import androidx.camera.core.SurfaceProcessor
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
 import java.nio.FloatBuffer
@@ -95,10 +95,11 @@ class LutSurfaceProcessor(
     override fun onOutputSurface(output: SurfaceOutput) {
         executor.execute {
             outputSurface = output
+            val outputSurface = output.getSurface(executor) { }
             eglSurface = EGL14.eglCreateWindowSurface(
                 eglDisplay,
                 getConfig(),
-                output.surface,
+                outputSurface,
                 intArrayOf(EGL14.EGL_NONE),
                 0,
             )
@@ -115,7 +116,7 @@ class LutSurfaceProcessor(
         val version = IntArray(2)
         EGL14.eglInitialize(eglDisplay, version, 0, version, 1)
         val configAttributes = intArrayOf(
-            EGL14.EGL_RENDERABLE_TYPE, EGL14.EGL_OPENGL_ES3_BIT_KHR,
+            EGL14.EGL_RENDERABLE_TYPE, 64,
             EGL14.EGL_RED_SIZE, 8,
             EGL14.EGL_GREEN_SIZE, 8,
             EGL14.EGL_BLUE_SIZE, 8,
@@ -139,7 +140,7 @@ class LutSurfaceProcessor(
 
     private fun getConfig(): EGLConfig {
         val attributes = intArrayOf(
-            EGL14.EGL_RENDERABLE_TYPE, EGL14.EGL_OPENGL_ES3_BIT_KHR,
+            EGL14.EGL_RENDERABLE_TYPE, 64,
             EGL14.EGL_RED_SIZE, 8,
             EGL14.EGL_GREEN_SIZE, 8,
             EGL14.EGL_BLUE_SIZE, 8,

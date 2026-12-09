@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/drawable_pose_dynamic_angle.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/drawable/pose_dynamic_angle.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/drawable_pose_portrait_standing.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/drawable/pose_portrait_standing.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/drawable_ic_grid.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/drawable/ic_grid.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/xml_data_extraction_rules.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/xml_backup_rules.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/drawable_ic_camera.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/drawable/ic_camera.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/drawable_pose_sitting_casual.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/drawable/pose_sitting_casual.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/drawable_ic_flash.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/drawable/ic_flash.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.chhavi.camera.app-debug-63:/drawable_ic_switch_camera.xml.flat",
+        "source": "com.chhavi.camera.app-main-65:/drawable/ic_switch_camera.xml"
+    }
+]

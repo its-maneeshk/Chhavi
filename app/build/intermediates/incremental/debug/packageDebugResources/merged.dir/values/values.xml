@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="chhavi_accent">#FFFFA65C</color>
+    <color name="chhavi_black">#FF090A0C</color>
+    <color name="chhavi_surface">#FF17191D</color>
+    <color name="chhavi_text">#FFF7F3EF</color>
+    <string name="app_name">Chhavi</string>
+    <string name="camera_permission_required">Camera access is required to capture photographs.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="phase_one_message">Camera implementation continues in Phase 3.</string>
+    <string name="phase_one_title">Chhavi foundation ready</string>
+    <style name="Theme.Chhavi" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/chhavi_black</item>
+        <item name="android:navigationBarColor">@color/chhavi_black</item>
+        <item name="android:windowBackground">@color/chhavi_black</item>
+    </style>
+</resources>

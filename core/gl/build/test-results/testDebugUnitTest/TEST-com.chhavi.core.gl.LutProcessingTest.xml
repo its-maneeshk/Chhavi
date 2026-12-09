@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.chhavi.core.gl.LutProcessingTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-09T09:12:54" hostname="NOTHING" time="0.117">
+  <properties/>
+  <testcase name="blendUsesIntensity" classname="com.chhavi.core.gl.LutProcessingTest" time="0.012"/>
+  <testcase name="trilinearSampleReturnsEndpoint" classname="com.chhavi.core.gl.LutProcessingTest" time="0.09"/>
+  <testcase name="parserAcceptsValidLut" classname="com.chhavi.core.gl.LutProcessingTest" time="0.001"/>
+  <testcase name="parserRejectsMalformedRgb" classname="com.chhavi.core.gl.LutProcessingTest" time="0.01"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

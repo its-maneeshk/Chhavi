@@ -8,6 +8,11 @@ object PoseMatcher {
     ): PoseAlignment {
         if (detected.size < 33) return PoseAlignment(0f, false, emptySet())
         val normalizedDetected = PoseNormalizer.normalize(detected)
+        val templatePoints = MutableList(33) { PosePoint(0f, 0f, visibility = 0f) }
+        template.points.forEach { (index, point) ->
+            templatePoints[index] = point.copy(visibility = 1f)
+        }
+        val normalizedTemplate = PoseNormalizer.normalize(templatePoints)
         var alignedCount = 0
         var totalDistance = 0f
         val aligned = mutableSetOf<Int>()
@@ -15,7 +20,9 @@ object PoseMatcher {
         template.points.forEach { (index, target) ->
             val point = normalizedDetected.getOrNull(index) ?: return@forEach
             if (point.visibility < 0.5f) return@forEach
-            val distance = PoseNormalizer.distance(point, target)
+            val normalizedTarget = normalizedTemplate.getOrNull(index)
+                ?: target.copy(visibility = 0f)
+            val distance = PoseNormalizer.distance(point, normalizedTarget)
             totalDistance += distance
             if (distance <= threshold) {
                 alignedCount++

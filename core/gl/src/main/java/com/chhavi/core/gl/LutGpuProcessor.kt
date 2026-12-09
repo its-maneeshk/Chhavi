@@ -75,7 +75,7 @@ class LutGpuProcessor : AutoCloseable {
         check(EGL14.eglInitialize(display, version, 0, version, 1)) { "Unable to initialize EGL." }
 
         val configAttributes = intArrayOf(
-            EGL14.EGL_RENDERABLE_TYPE, EGL14.EGL_OPENGL_ES3_BIT_KHR,
+            EGL14.EGL_RENDERABLE_TYPE, 64,
             EGL14.EGL_RED_SIZE, 8,
             EGL14.EGL_GREEN_SIZE, 8,
             EGL14.EGL_BLUE_SIZE, 8,

@@ -53,7 +53,7 @@ class PoseLandmarkerDetector(
 
     private fun handleResult(result: PoseLandmarkerResult, input: MPImage) {
         try {
-            val landmarks = result.landmarks().firstOrNull()?.landmarks()
+            val landmarks = result.landmarks().firstOrNull()
                 ?: run {
                     executor.execute { onResult(null) }
                     return
