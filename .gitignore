@@ -1,0 +1,13 @@
+.gradle/
+.idea/
+local.properties
+*.iml
+build/
+**/build/
+captures/
+.DS_Store
+Thumbs.db
+*.jks
+*.keystore
+app/google-services.json
+app/src/main/assets/models/*.task.tmp

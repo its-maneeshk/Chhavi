@@ -1,6 +1,7 @@
 package com.chhavi.camera
 
 import android.content.Context
+import com.chhavi.core.camera.CameraController
 
 /**
  * Lightweight dependency container for application-wide services.
@@ -10,4 +11,5 @@ import android.content.Context
  */
 class AppContainer(context: Context) {
     val applicationContext: Context = context.applicationContext
+    val cameraController = CameraController(applicationContext)
 }

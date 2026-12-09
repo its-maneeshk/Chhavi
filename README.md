@@ -31,7 +31,7 @@ CameraX lifecycle and manual controls are implemented in Phase 3. The complete c
 
 ## Next Step
 
-Send `Continue` to start **Phase 3: Camera Infrastructure**.
+Phase 4 application UI is implemented. Hardware validation remains required on a physical Android device.
 
 ## Phase 1 Verification Limitation
 
@@ -41,3 +41,55 @@ The Android SDK was not detected at the standard SDK location and no Gradle exec
 ./gradlew clean
 ./gradlew assembleDebug
 ```
+
+## Architecture
+
+```text
+App
+├── Viewfinder feature
+│   ├── CameraController
+│   ├── Compose controls
+│   └── Pose/LUT overlays
+├── Core Camera
+│   ├── CameraX lifecycle
+│   ├── Camera2 interop
+│   └── MediaStore saving
+├── Core GL
+│   ├── .cube LUT parser
+│   └── OpenGL ES processors
+├── Core Pose
+│   └── MediaPipe pose pipeline
+└── Gallery feature
+    └── MediaStore photograph viewer
+```
+
+## Build
+
+```bash
+./gradlew clean
+./gradlew assembleDebug
+./gradlew assembleRelease
+./gradlew test
+```
+
+The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`.
+
+## MediaPipe Model
+
+The official lite pose model is included at:
+
+`app/src/main/assets/models/pose_landmarker_lite.task`
+
+To refresh it:
+
+```powershell
+./scripts/download_pose_model.ps1
+```
+
+## Custom LUT Import
+
+Chhavi accepts valid `.cube` LUT 3D files through Android Storage Access Framework. Invalid sizes, domains, RGB entries, and malformed files are rejected safely.
+
+## Physical Device Validation
+
+Camera preview, switching, flash, manual controls, pose inference, LUT preview/capture consistency, MediaStore writing, and lifecycle behavior require testing on a physical Android device.

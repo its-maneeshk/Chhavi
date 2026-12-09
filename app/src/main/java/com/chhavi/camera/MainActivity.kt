@@ -25,9 +25,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.chhavi.camera.ui.theme.ChhaviTheme
+import com.chhavi.feature.gallery.GalleryScreen
+import com.chhavi.feature.viewfinder.ViewfinderScreen
 
 class MainActivity : ComponentActivity() {
     private var cameraPermissionGranted by mutableStateOf(false)
+    private var galleryUri by mutableStateOf<android.net.Uri?>(null)
+    private var showGallery by mutableStateOf(false)
 
     private val cameraPermissionLauncher =
         registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
@@ -50,7 +54,20 @@ class MainActivity : ComponentActivity() {
                     color = MaterialTheme.colorScheme.background,
                 ) {
                     if (cameraPermissionGranted) {
-                        FoundationScreen()
+                        if (showGallery) {
+                            GalleryScreen(
+                                highlightedUri = galleryUri,
+                                onClose = { showGallery = false },
+                            )
+                        } else {
+                            ViewfinderScreen(
+                                controller = (application as ChhaviApplication).appContainer.cameraController,
+                                onOpenGallery = { uri ->
+                                    galleryUri = uri
+                                    showGallery = true
+                                },
+                            )
+                        }
                     } else {
                         PermissionScreen(
                             onGrantPermission = {
