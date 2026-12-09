@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="chhavi_black">#FF090A0C</color>
+    <color name="chhavi_surface">#FF17191D</color>
+    <color name="chhavi_accent">#FFFFA65C</color>
+    <color name="chhavi_text">#FFF7F3EF</color>
+</resources>

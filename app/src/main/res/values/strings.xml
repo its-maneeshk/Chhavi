@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chhavi</string>
+    <string name="camera_permission_required">Camera access is required to capture photographs.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="phase_one_title">Chhavi foundation ready</string>
+    <string name="phase_one_message">Camera implementation continues in Phase 3.</string>
+</resources>
